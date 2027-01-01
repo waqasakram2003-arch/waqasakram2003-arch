@@ -193,6 +193,111 @@ I enjoy designing and managing infrastructure for real production environments. 
 
 ---
 
+## Tools and Skills
+
+### Penetration Testing and VAPT Tools
+
+Tools I use regularly in offensive engagements and security assessments:
+
+- Burp Suite Pro — web application interception, scanning, and manual exploitation
+- Nmap — network discovery, port scanning, and service enumeration
+- Metasploit Framework — exploitation and post-exploitation
+- Nikto — web server vulnerability scanner
+- SQLMap — automated SQL injection detection and exploitation
+- Gobuster and Dirbuster — directory and file brute forcing
+- Hydra and Medusa — credential brute forcing
+- Netcat and Socat — network connections and reverse shells
+- Wireshark — network traffic analysis and packet capture
+- Responder — network poisoning and credential capture
+- John the Ripper and Hashcat — password cracking
+- CrackMapExec — network and AD assessment
+- BloodHound — Active Directory attack path mapping
+- Impacket — network protocol tools and AD exploitation
+- WPScan — WordPress vulnerability scanning
+- Nuclei — template-based vulnerability scanning
+- ffuf — fast web fuzzer for directory, parameter, and content discovery
+- theHarvester — OSINT and email/subdomain harvesting
+- Shodan — internet-facing asset discovery
+- ExifTool — metadata extraction and analysis
+
+### SOC and Defensive Tools
+
+Tools I use in security operations, monitoring, and incident response:
+
+- Splunk — SIEM, log ingestion, search, and dashboards
+- Elastic Stack (ELK) — log aggregation, indexing, and visualization
+- Wazuh — open-source SIEM and endpoint detection
+- Snort and Suricata — network intrusion detection
+- Zeek — network traffic analysis and logging
+- YARA — malware pattern matching and detection rules
+- Volatility — memory forensics and analysis
+- Autopsy — digital forensics investigation
+- Wireshark — packet analysis for incident investigation
+- TheHive — security incident response platform
+- MITRE ATT&CK Framework — threat modeling and detection mapping
+- Sysmon — Windows system monitoring and logging
+- OSQuery — endpoint visibility and threat hunting
+- Sigma — detection rule writing for SIEM platforms
+- CyberChef — data decoding, encoding, and transformation
+
+### Reconnaissance and OSINT
+
+- Maltego — visual OSINT and link analysis
+- Recon-ng — web reconnaissance framework
+- theHarvester — email, domain, and IP harvesting
+- Amass — subdomain enumeration and attack surface mapping
+- Subfinder — passive subdomain discovery
+- dnsx — DNS resolution and enumeration
+- Shodan and Censys — exposed asset discovery
+- Google Dorks — advanced search operator techniques
+- Wayback Machine and archive analysis
+
+### Development Languages
+
+- PHP — primary backend language for most production systems
+- JavaScript and TypeScript — frontend and Node.js backend
+- Python — automation, scripting, security tools, and AI integration
+- C# — .NET application development
+- Bash — Linux scripting and automation
+- PowerShell — Windows automation and administration
+- HTML and CSS — frontend structure and styling
+- SQL — database queries, stored procedures, and optimization
+
+### Development Frameworks and Libraries
+
+- Node.js and Express — REST APIs and backend services
+- React — frontend single-page applications
+- Laravel basics — PHP MVC framework
+- Playwright — browser automation and scraping
+- n8n — workflow and automation orchestration
+- Gemini API — AI integration and content generation
+- REST API design and consumption
+- JWT and session-based authentication implementation
+
+### Databases
+
+- MySQL and MariaDB — primary relational databases for production systems
+- MongoDB — document store for Node.js applications
+- PostgreSQL — advanced relational database
+- SQLite — lightweight embedded database
+- Redis — caching and session storage basics
+
+### Infrastructure and DevOps
+
+- Linux — Ubuntu, Kali, Arch, CentOS administration
+- Windows Server — basic administration and hardening
+- Nginx — reverse proxy, SSL termination, virtual hosting
+- Apache — web server configuration
+- Oracle Cloud — VM provisioning and network configuration
+- SSH — key-based authentication, tunneling, and secure deployment
+- Git — version control and deployment workflows
+- cPanel — shared hosting management
+- Hostinger — deployment and file management via API
+- Docker basics — containerization for development environments
+- Certbot and Let's Encrypt — SSL certificate management
+
+---
+
 ## Production Systems
 
 | Project | Description |
