@@ -23,7 +23,7 @@
 
 <img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-### 👨‍💻 About Me
+### About Me
 
 Most developers hand over an application and hope it holds. I come at it from both sides — I write the application, and then I attack it the way an outsider would: the auth bypass, the IDOR, the injected parameter, the admin page that answers to a guessed URL.
 
@@ -31,18 +31,18 @@ That second pass is the part most small businesses never get, and it is where I 
 
 I also teach this for a living. Over **500+ students** have come through my classes on offensive security.
 
-- 🔐 **Penetration Tester & VAPT Specialist** — web app focus
-- 🏗️ **Full-Stack Developer** — PHP · Node.js · React
-- 🎓 **Offensive Security Instructor** at Zynex Solutions
-- 🏆 **ZettaByt × National CERT Hackathon** — 11th of 70+ (solo)
-- 📜 **CompTIA Security+ ce** · TryHackMe Jr Pentester
-- 📍 Islamabad, Pakistan
+- **Penetration Tester & VAPT Specialist** — web app focus
+- **Full-Stack Developer** — PHP · Node.js · React
+- **Offensive Security Instructor** at Zynex Solutions
+- **ZettaByt × National CERT Hackathon** — 11th of 70+ (solo)
+- **CompTIA Security+ ce** · TryHackMe Jr Pentester
+- Islamabad, Pakistan
 
 <br clear="right"/>
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=waqasakram2003-arch&show_icons=true&theme=github_dark&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&count_private=true"/>
@@ -52,7 +52,7 @@ I also teach this for a living. Over **500+ students** have come through my clas
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Security**
 
@@ -84,26 +84,26 @@ I also teach this for a living. Over **500+ students** have come through my clas
 
 ---
 
-### ⚔️ What I Do
+### What I Do
 
-| 🏗️ Build | 🔓 Break | 🎓 Teach |
+| Build | Break | Teach |
 | :--- | :--- | :--- |
 | Full-stack web apps in PHP and Node.js — custom admin panels, role-based access, real deployment pipelines | Web application penetration testing — authentication bypass, IDOR, injection, business-logic flaws, misconfiguration | Offensive security curriculum, hands-on labs and CTF events; 500+ students across three institutes |
-| Multi-tenant SaaS, e-commerce, booking and case-management systems | Secure code review: the query that forgot its visibility check, the endpoint that trusts the client | An end-to-end internship programme I run — cohorts, graded assignments, anti-cheat exams |
+| Multi-tenant SaaS, e-commerce, booking and case-management systems | Secure code review: the query that forgot its visibility check, the endpoint that trusts the client | An end-to-end internship programme — cohorts, graded assignments, anti-cheat exams |
 
 ---
 
-### 🚀 Featured Work
+### Featured Work
 
-#### 🔐 Vulnerable & Secure Banking Application
+#### Vulnerable & Secure Banking Application
 
 A banking application built **twice** — once deliberately vulnerable, once hardened — so the same feature can be attacked in one build and defended in the other, side by side.
 
-The vulnerable build carries real, exploitable flaws: stored XSS → persistent defacement, RCE, broken authentication, IDOR. The secure build closes each one and documents the fix.
+The vulnerable build carries real, exploitable flaws: stored XSS leading to persistent defacement, RCE, broken authentication, IDOR. The secure build closes each one and documents the fix.
 
 `Node.js` `Express` `MongoDB` `React`
 
-#### 🏢 Production Systems, Live
+#### Production Systems, Live
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
@@ -117,18 +117,18 @@ The vulnerable build carries real, exploitable flaws: stored XSS → persistent 
 
 ---
 
-### 🎓 Teaching Experience
+### Teaching Experience
 
 | Role | Organisation | Period |
 | :--- | :--- | :--- |
 | Offensive Security Instructor | **Zynex Solutions** | Jul 2025 – present · 500+ students |
 | Cyber Security Instructor | **Bano Qabil, Multan** | Jan – Apr 2026 · Appreciation Shield; students placed 2nd |
-| Cyber Security Instructor | **Corvit Systems, Multan** | Mar – May 2025 · NAVTTC CEH programme |
+| Cyber Security Instructor | **Corvit Systems, Multan** | Mar – May 2025 · NAVTTC programme |
 | System Administrator | **Tech Biz Security** | Infrastructure, deployment & security operations |
 
 ---
 
-### 📜 Certifications
+### Certifications
 
 <p>
   <img src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-e2231a?style=for-the-badge&logo=comptia&logoColor=white&labelColor=161b22"/>
@@ -137,13 +137,13 @@ The vulnerable build carries real, exploitable flaws: stored XSS → persistent 
   <img src="https://img.shields.io/badge/Offensive%20Security-Instructor-58a6ff?style=for-the-badge&labelColor=161b22"/>
 </p>
 
-🎓 **BS Information Technology** — MNS University of Agriculture, Multan (CGPA 3.34)
+**BS Information Technology** — MNS University of Agriculture, Multan (CGPA 3.34)
 
-🏆 **ZettaByt × National CERT Hackathon** — 11th of 70+ teams, competing solo
+**ZettaByt × National CERT Hackathon** — 11th of 70+ teams, competing solo
 
 ---
 
-### 💼 Services
+### Services
 
 Available for **penetration testing & VAPT**, **web & software development**, **secure code review**, and **cyber security training**. Fixed price, agreed before any work starts.
 
