@@ -1,22 +1,22 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e2a3a&height=140&section=header&text=Waqas%20Akram&fontColor=58a6ff&fontSize=52&animation=fadeIn&fontAlignY=42&desc=Penetration%20Tester%20·%20Full-Stack%20Developer%20·%20Security%20Instructor&descAlignY=65&descSize=15&descColor=8b949e"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e1b4b&height=150&section=header&text=Waqas%20Akram&fontColor=818cf8&fontSize=52&animation=fadeIn&fontAlignY=42&desc=Penetration%20Tester%20·%20Full-Stack%20Developer%20·%20Security%20Instructor&descAlignY=65&descSize=15&descColor=94a3b8"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&random=false&width=620&lines=I+build+web+applications...;...then+I+break+them.;Penetration+Tester+%26+VAPT+Specialist;Full-Stack+Developer+%7C+PHP+%26+Node.js;Offensive+Security+Instructor+%7C+500%2B+Students;Building+Secure+Applications+%26+Systems" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=818CF8&center=true&vCenter=true&random=false&width=620&lines=I+build+web+applications...;...then+I+break+them.;Penetration+Tester+%26+VAPT+Specialist;Full-Stack+Developer+%7C+PHP+%26+Node.js;Offensive+Security+Instructor+%7C+500%2B+Students;Building+Secure+Applications+%26+Systems" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/Website-techbiz--sec.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22"/></a>&nbsp;
-  <a href="https://linkedin.com/in/waqas-akram-700329270"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161b22"/></a>&nbsp;
-  <a href="https://www.instagram.com/waqas_akram__/"><img src="https://img.shields.io/badge/Instagram-Follow-c13584?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161b22"/></a>&nbsp;
-  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8b949e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22"/></a>
+  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/Website-techbiz--sec.com-818cf8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a"/></a>&nbsp;
+  <a href="https://linkedin.com/in/waqas-akram-700329270"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a"/></a>&nbsp;
+  <a href="https://www.instagram.com/waqas_akram__/"><img src="https://img.shields.io/badge/Instagram-Follow-c13584?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f172a"/></a>&nbsp;
+  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-64748b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a"/></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=waqasakram2003-arch&color=58a6ff&style=flat-square&label=Profile+Views"/>
+  <img src="https://komarev.com/ghpvc/?username=waqasakram2003-arch&color=818cf8&style=flat-square&label=Profile+Views"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Offensive%20Security-f78166?style=flat-square&labelColor=161b22"/>
+  <img src="https://img.shields.io/badge/Focus-Offensive%20Security-a78bfa?style=flat-square&labelColor=0f172a"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Based-Pakistan-58a6ff?style=flat-square&logo=googlemaps&logoColor=white&labelColor=161b22"/>
+  <img src="https://img.shields.io/badge/Based-Pakistan-818cf8?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0f172a"/>
 </p>
 
 ---
@@ -45,9 +45,9 @@ I also teach this for a living. Over **500+ students** have come through my clas
 ### GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=waqasakram2003-arch&show_icons=true&theme=github_dark&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&count_private=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=waqasakram2003-arch&show_icons=true&theme=github_dark&hide_border=true&title_color=818cf8&icon_color=a78bfa&text_color=cbd5e1&bg_color=0f172a&count_private=true"/>
   &nbsp;
-  <img width="48%" src="https://streak-stats.demolab.com/?user=waqasakram2003-arch&theme=github-dark-blue&hide_border=true&stroke=161b22&ring=58a6ff&fire=f78166&currStreakLabel=58a6ff&background=0d1117&sideLabels=8b949e&dates=8b949e"/>
+  <img width="48%" src="https://streak-stats.demolab.com/?user=waqasakram2003-arch&theme=github-dark-blue&hide_border=true&stroke=1e1b4b&ring=818cf8&fire=a78bfa&currStreakLabel=818cf8&background=0f172a&sideLabels=94a3b8&dates=94a3b8"/>
 </p>
 
 ---
@@ -60,7 +60,7 @@ I also teach this for a living. Over **500+ students** have come through my clas
 ![Nmap](https://img.shields.io/badge/Nmap-004088?style=flat-square&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-21262d?style=flat-square&logo=owasp&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-1e1b4b?style=flat-square&logo=owasp&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=flat-square&logo=kalilinux&logoColor=white)
 
 **Languages & Frameworks**
@@ -134,10 +134,10 @@ The vulnerable build carries real, exploitable flaws: stored XSS leading to pers
 ### Certifications
 
 <p>
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-e2231a?style=for-the-badge&logo=comptia&logoColor=white&labelColor=161b22"/>
-  <img src="https://img.shields.io/badge/TryHackMe-Jr%20Penetration%20Tester-212c42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=161b22"/>
-  <img src="https://img.shields.io/badge/TryHackMe-Pre%20Security-212c42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=161b22"/>
-  <img src="https://img.shields.io/badge/Offensive%20Security-Instructor-58a6ff?style=for-the-badge&labelColor=161b22"/>
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-e2231a?style=for-the-badge&logo=comptia&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/TryHackMe-Jr%20Penetration%20Tester-1e1b4b?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/TryHackMe-Pre%20Security-1e1b4b?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0f172a"/>
+  <img src="https://img.shields.io/badge/Offensive%20Security-Instructor-818cf8?style=for-the-badge&labelColor=0f172a"/>
 </p>
 
 **BS Information Technology** — MNS University of Agriculture, Multan (CGPA 3.34)
@@ -151,9 +151,9 @@ The vulnerable build carries real, exploitable flaws: stored XSS leading to pers
 Available for **penetration testing & VAPT**, **web & software development**, **secure code review**, and **cyber security training**. Fixed price, agreed before any work starts.
 
 <p align="center">
-  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-waqasakram2003%40gmail.com-8b949e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22"/></a>
+  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-waqasakram2003%40gmail.com-64748b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a"/></a>
   &nbsp;
-  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/Website-techbiz--sec.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22"/></a>
+  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/Website-techbiz--sec.com-818cf8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a"/></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2a3a,50:161b22,100:0d1117&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:0f172a,100:020617&height=100&section=footer"/>
