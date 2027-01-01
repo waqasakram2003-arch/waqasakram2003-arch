@@ -317,6 +317,8 @@ Tools I use in network engagements:
 ![Nuclei](https://img.shields.io/badge/Nuclei-00BFFF?style=for-the-badge&logo=projectdiscovery&logoColor=white)
 ![ffuf](https://img.shields.io/badge/ffuf-FF4500?style=for-the-badge&logo=go&logoColor=white)
 ![Responder](https://img.shields.io/badge/Responder-8A2BE2?style=for-the-badge&logo=linux&logoColor=white)
+![Nessus](https://img.shields.io/badge/Nessus-00B388?style=for-the-badge&logo=tenable&logoColor=white)
+![Nikto](https://img.shields.io/badge/Nikto-8B0000?style=for-the-badge&logo=perl&logoColor=white)
 
 **Active Directory & Network Tools**
 
@@ -333,6 +335,13 @@ Tools I use in network engagements:
 ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-3D97D3?style=for-the-badge&logo=wazuh&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Nessus](https://img.shields.io/badge/Nessus-00B388?style=for-the-badge&logo=tenable&logoColor=white)
+![Nikto](https://img.shields.io/badge/Nikto-8B0000?style=for-the-badge&logo=perl&logoColor=white)
+![EDR](https://img.shields.io/badge/EDR-6A0DAD?style=for-the-badge&logo=shield&logoColor=white)
+![XDR](https://img.shields.io/badge/XDR-1A1A2E?style=for-the-badge&logo=paloaltonetworks&logoColor=white)
+![LimaCharlie](https://img.shields.io/badge/LimaCharlie-00C3FF?style=for-the-badge&logo=cloudflarepages&logoColor=white)
+![Email Security](https://img.shields.io/badge/Email_Security-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
 ![Snort](https://img.shields.io/badge/Snort-CC0000?style=for-the-badge&logo=snort&logoColor=white)
 ![YARA](https://img.shields.io/badge/YARA-FF8C00?style=for-the-badge&logo=virustotal&logoColor=white)
 ![Volatility](https://img.shields.io/badge/Volatility-696969?style=for-the-badge&logo=python&logoColor=white)
