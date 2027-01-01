@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="100%">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+<stop offset="0%" stop-color="#020617"/>
+<stop offset="55%" stop-color="#0f172a"/>
+<stop offset="100%" stop-color="#1e1b4b"/>
+</linearGradient>
+</defs>
+<rect width="900" height="260" fill="url(#bg)" rx="10"/>
+<rect width="4" height="260" fill="#818cf8" rx="2"/>
+<text x="24" y="36" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#818cf8">Tech Stack</text>
+<rect x="24" y="46" width="852" height="1" fill="#818cf830"/>
+<!-- Security row -->
+<text x="24" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#64748b" letter-spacing="1">SECURITY</text>
+<!-- Burp Suite --><rect x="24" y="70" width="90" height="24" fill="#FF6633" rx="5"/><text x="69" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Burp Suite</text>
+<!-- Nmap --><rect x="122" y="70" width="60" height="24" fill="#004088" rx="5"/><text x="152" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Nmap</text>
+<!-- Metasploit --><rect x="190" y="70" width="90" height="24" fill="#2596CD" rx="5"/><text x="235" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Metasploit</text>
+<!-- Wireshark --><rect x="288" y="70" width="85" height="24" fill="#1679A7" rx="5"/><text x="330" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Wireshark</text>
+<!-- OWASP --><rect x="381" y="70" width="100" height="24" fill="#1e1b4b" rx="5" stroke="#818cf840" stroke-width="1"/><text x="431" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="#a78bfa" font-weight="600">OWASP Top 10</text>
+<!-- Kali --><rect x="489" y="70" width="85" height="24" fill="#268BEE" rx="5"/><text x="531" y="87" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Kali Linux</text>
+<!-- Languages row -->
+<text x="24" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#64748b" letter-spacing="1">LANGUAGES &amp; FRAMEWORKS</text>
+<!-- PHP --><rect x="24" y="126" width="52" height="24" fill="#777BB4" rx="5"/><text x="50" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">PHP</text>
+<!-- JS --><rect x="84" y="126" width="88" height="24" fill="#F7DF1E" rx="5"/><text x="128" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="#1a1a1a" font-weight="600">JavaScript</text>
+<!-- TS --><rect x="180" y="126" width="95" height="24" fill="#3178C6" rx="5"/><text x="227" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">TypeScript</text>
+<!-- Python --><rect x="283" y="126" width="64" height="24" fill="#3776AB" rx="5"/><text x="315" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Python</text>
+<!-- Node --><rect x="355" y="126" width="68" height="24" fill="#339933" rx="5"/><text x="389" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Node.js</text>
+<!-- React --><rect x="431" y="126" width="60" height="24" fill="#20232a" rx="5" stroke="#61DAFB40" stroke-width="1"/><text x="461" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="#61DAFB" font-weight="600">React</text>
+<!-- C# --><rect x="499" y="126" width="44" height="24" fill="#512BD4" rx="5"/><text x="521" y="143" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">C#</text>
+<!-- DB row -->
+<text x="24" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" fill="#64748b" letter-spacing="1">DATABASES &amp; INFRASTRUCTURE</text>
+<!-- MySQL --><rect x="24" y="184" width="62" height="24" fill="#4479A1" rx="5"/><text x="55" y="201" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">MySQL</text>
+<!-- MongoDB --><rect x="94" y="184" width="80" height="24" fill="#47A248" rx="5"/><text x="134" y="201" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">MongoDB</text>
+<!-- PostgreSQL --><rect x="182" y="184" width="90" height="24" fill="#4169E1" rx="5"/><text x="227" y="201" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">PostgreSQL</text>
+<!-- Linux --><rect x="280" y="184" width="60" height="24" fill="#1c1c1c" rx="5" stroke="#FCC62440" stroke-width="1"/><text x="310" y="201" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="#FCC624" font-weight="600">Linux</text>
+<!-- Nginx --><rect x="348" y="184" width="62" height="24" fill="#009639" rx="5"/><text x="379" y="201" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Nginx</text>
+<!-- Oracle --><rect x="418" y="184" width="100" height="24" fill="#F80000" rx="5"/><text x="468" y="201" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11.5" fill="white" font-weight="600">Oracle Cloud</text>
+<rect x="24" y="224" width="852" height="1" fill="#818cf820"/>
+<text x="24" y="246" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#64748b">Systems: Kali Linux · Ubuntu · Windows Server · Arch Linux &nbsp; | &nbsp; Tools: Git · Docker · n8n · Playwright · Gemini API</text>
+</svg>
