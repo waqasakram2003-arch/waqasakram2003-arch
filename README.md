@@ -1,110 +1,156 @@
-<h1 align="center">Waqas Akram</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003d1a,100:00d26a&height=140&section=header&text=Waqas%20Akram&fontColor=00d26a&fontSize=52&animation=fadeIn&fontAlignY=42&desc=Penetration%20Tester%20·%20Full-Stack%20Developer%20·%20Security%20Instructor&descAlignY=65&descSize=15&descColor=8b949e"/>
 
 <p align="center">
-  <strong>I build web applications, then I break them.</strong><br>
-  Cyber Security Instructor · Full-stack developer · Penetration testing &amp; VAPT<br>
-  <sub>Multan, Pakistan</sub>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00D26A&center=true&vCenter=true&random=false&width=620&lines=I+build+web+applications...;...then+I+break+them.;Penetration+Tester+%26+VAPT+Specialist;Full-Stack+Developer+%7C+PHP+%26+Node.js;500%2B+Students+Trained+%7C+CEH+v13;Building+Secure+Applications+%26+Systems" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <a href="https://techbiz-sec.com"><img alt="Website" src="https://img.shields.io/badge/Website-techbiz--sec.com-0b3d2c?style=for-the-badge"></a>
-  <a href="mailto:waqasakram2003@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact-b23b2a?style=for-the-badge"></a>
+  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/🌐%20Website-techbiz--sec.com-00d26a?style=for-the-badge&labelColor=0d1117"/></a>&nbsp;
+  <a href="https://linkedin.com/in/waqas-akram-700329270"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>&nbsp;
+  <a href="https://www.instagram.com/waqas_akram__/"><img src="https://img.shields.io/badge/Instagram-Follow-e4405f?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117"/></a>&nbsp;
+  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ff6b6b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=waqasakram2003-arch&color=00d26a&style=flat-square&label=Profile+Views"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Focus-Offensive%20Security-00d26a?style=flat-square&labelColor=0d1117"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Location-Pakistan-00d26a?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0d1117"/>
 </p>
 
 ---
 
-Most developers hand over an application and hope it holds. I come at it from both sides: I write
-the application, and then I attack it the way an outsider would — the auth bypass, the IDOR, the
-injected parameter, the admin page that answers to a guessed URL. That second pass is the part most
-small businesses never get, and it is where I spend my time.
+<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-I also teach this for a living. Over **500 students** have come through my classes on offensive
-security, which keeps the fundamentals sharp in a way that building alone does not.
+### 👨‍💻 About Me
+
+Most developers hand over an application and hope it holds. I come at it from both sides — I write the application, and then I attack it the way an outsider would: the auth bypass, the IDOR, the injected parameter, the admin page that answers to a guessed URL.
+
+That second pass is the part most small businesses never get, and it is where I spend my time.
+
+I also teach this for a living. Over **500+ students** have come through my classes on offensive security.
+
+- 🔐 **Penetration Tester & VAPT Specialist** — web app focus
+- 🏗️ **Full-Stack Developer** — PHP · Node.js · React
+- 🎓 **Cyber Security Instructor** at Zynex Solutions
+- 🏆 **ZettaByt × National CERT Hackathon** — 11th of 70+ (solo)
+- 📜 **CompTIA Security+ ce** · TryHackMe Jr Pentester
+- 📍 Islamabad, Pakistan
+
+<br clear="right"/>
 
 ---
 
-## What I do
+### 📊 GitHub Stats
 
-| Build | Break | Teach |
-| :--- | :--- | :--- |
-| Full-stack web applications in PHP and Node.js, with custom admin panels, role-based access and real deployment pipelines | Web application penetration testing — authentication, access control, injection, business-logic flaws, misconfiguration | Offensive security instruction delivering CEH v13 curriculum content, hands-on labs and CTF events |
-| Multi-tenant SaaS, e-commerce, booking and case-management systems | Secure code review: finding the query that forgot its visibility check, the endpoint that trusts the client | 500+ students across three institutes, plus an internship programme I run end to end |
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=waqasakram2003-arch&show_icons=true&theme=github_dark&hide_border=true&title_color=00d26a&icon_color=00d26a&text_color=c9d1d9&bg_color=0d1117&count_private=true"/>
+  &nbsp;
+  <img width="48%" src="https://streak-stats.demolab.com/?user=waqasakram2003-arch&theme=github-dark-blue&hide_border=true&stroke=0d1117&ring=00d26a&fire=ff6b6b&currStreakLabel=00d26a&background=0d1117&sideLabels=8b949e&dates=8b949e"/>
+</p>
 
 ---
 
-## Featured work
+### 🛠️ Tech Stack
 
-### 🔐 Vulnerable &amp; Secure Banking Application — *final year project*
+**Security**
 
-A banking application built **twice**: once deliberately vulnerable, once hardened — so the same
-feature can be attacked in one build and defended in the other, side by side.
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004088?style=flat-square&logo=nmap&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-000000?style=flat-square&logo=owasp&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=flat-square&logo=kalilinux&logoColor=white)
 
-The vulnerable build carries real, exploitable flaws: stored XSS leading to persistent defacement,
-remote code execution, broken authentication and insecure direct object references. The secure build
-closes each one and documents why the fix works. This is the clearest demonstration I have of the
-whole loop — write it, break it, prove the fix.
+**Languages & Frameworks**
 
-**Stack:** Node.js · Express · MongoDB · React
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-### 🏢 Production systems, live
+**Databases & Infrastructure**
 
-| Project | What it is | Live |
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+---
+
+### ⚔️ What I Do
+
+| 🏗️ Build | 🔓 Break | 🎓 Teach |
 | :--- | :--- | :--- |
-| **Tech Biz Security** | Cyber security company site, training academy, CTF platform, student portal and certificate issuing | [techbiz-sec.com](https://techbiz-sec.com) |
-| **Academy &amp; LMS** | Internship programme: cohorts, graded assignments, leaderboards, timed anti-cheat exams | [academy.techbiz-sec.com](https://academy.techbiz-sec.com) |
-| **OurCase** | Legal practice SaaS — matters, documents, deadlines, multi-user visibility rules | [ourcase.techbiz-sec.com](https://ourcase.techbiz-sec.com) |
+| Full-stack web apps in PHP and Node.js — custom admin panels, role-based access, real deployment pipelines | Web application penetration testing — authentication bypass, IDOR, injection, business-logic flaws, misconfiguration | CEH v13 curriculum, hands-on labs and CTF events; 500+ students across three institutes |
+| Multi-tenant SaaS, e-commerce, booking and case-management systems | Secure code review: the query that forgot its visibility check, the endpoint that trusts the client | An end-to-end internship programme I run — cohorts, graded assignments, anti-cheat exams |
+
+---
+
+### 🚀 Featured Work
+
+#### 🔐 Vulnerable & Secure Banking Application — *Final Year Project*
+
+A banking application built **twice** — once deliberately vulnerable, once hardened — so the same feature can be attacked in one build and defended in the other, side by side.
+
+The vulnerable build carries real, exploitable flaws: stored XSS → persistent defacement, RCE, broken authentication, IDOR. The secure build closes each one and documents the fix.
+
+`Node.js` `Express` `MongoDB` `React`
+
+#### 🏢 Production Systems, Live
+
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **Tech Biz Security** | Cyber security company site, academy, CTF platform, student portal & certificate system | [techbiz-sec.com](https://techbiz-sec.com) |
+| **Academy & LMS** | Internship cohorts, graded tasks, leaderboards, timed anti-cheat exams | [academy.techbiz-sec.com](https://academy.techbiz-sec.com) |
+| **OurCase** | Legal practice SaaS — matters, documents, deadlines, multi-user permissions | [ourcase.techbiz-sec.com](https://ourcase.techbiz-sec.com) |
 | **Safe Cash Exchange** | Currency exchange platform, three verticals, custom admin | [safecash.uk](https://safecash.uk) |
-| **Mason Law** | US personal-injury firm site with full technical SEO and an intake chatbot | [masonlawpersonalinjury.com](https://masonlawpersonalinjury.com) |
-| **Liberty SSD Law** | Nationwide disability-law firm site, custom CMS, large-scale programmatic SEO | [masonsocialsec.com](https://masonsocialsec.com) |
-| **Remote Support** | Consent-based remote support and monitoring — explicit opt-in, no hidden collection | [monitor.techbiz-sec.com](https://monitor.techbiz-sec.com) |
-
-Client source is kept private. Architecture write-ups are published as case studies instead.
+| **Mason Law** | US personal-injury firm — full SEO, intake chatbot | [masonlawpersonalinjury.com](https://masonlawpersonalinjury.com) |
+| **Liberty SSD Law** | Nationwide disability-law firm, custom CMS, programmatic SEO | [masonsocialsec.com](https://masonsocialsec.com) |
+| **Remote Support** | Consent-based remote support & monitoring — explicit opt-in, no hidden collection | [monitor.techbiz-sec.com](https://monitor.techbiz-sec.com) |
 
 ---
 
-## Certifications
+### 🎓 Teaching Experience
+
+| Role | Organisation | Period |
+| :--- | :--- | :--- |
+| Cyber Security Instructor | **Zynex Solutions** | Jul 2025 – present · 500+ students · CEH v13 |
+| Cyber Security Instructor | **Bano Qabil, Multan** | Jan – Apr 2026 · Appreciation Shield; students placed 2nd |
+| Cyber Security Instructor | **Corvit Systems, Multan** | Mar – May 2025 · NAVTTC CEH programme |
+| System Administrator | **Tech Biz Security** | Infrastructure, deployment & security operations |
+
+---
+
+### 📜 Certifications
 
 <p>
-  <img alt="CompTIA Security+" src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-e2231a?style=flat-square&logo=comptia&logoColor=white">
-  <img alt="TryHackMe Junior Penetration Tester" src="https://img.shields.io/badge/TryHackMe-Junior%20Penetration%20Tester-212c42?style=flat-square&logo=tryhackme&logoColor=white">
-  <img alt="TryHackMe Pre Security" src="https://img.shields.io/badge/TryHackMe-Pre%20Security-212c42?style=flat-square&logo=tryhackme&logoColor=white">
-  <img alt="Web Fundamentals" src="https://img.shields.io/badge/Web-Fundamentals-2f6f4e?style=flat-square">
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-e2231a?style=for-the-badge&logo=comptia&logoColor=white&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/TryHackMe-Jr%20Penetration%20Tester-212c42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/TryHackMe-Pre%20Security-212c42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/CEH%20v13-Labs%20%26%20Exam%20Prep-00d26a?style=for-the-badge&labelColor=0d1117"/>
 </p>
 
-**Education:** BS Information Technology — MNS University of Agriculture, Multan
+🎓 **BS Information Technology** — MNS University of Agriculture, Multan (CGPA 3.34)
 
-**Hackathon:** ZettaByt × National CERT — competed solo, placed **11th of 70+ teams**
-
----
-
-## Teaching
-
-| Role | Where | Detail |
-| :--- | :--- | :--- |
-| Cyber Security Instructor | **Zynex Solutions** | Jul 2025 – present · 500+ students · CEH v13 curriculum |
-| Cyber Security Instructor | **Bano Qabil, Multan** | Jan – Apr 2026 · awarded Appreciation Shield; students placed 2nd |
-| Cyber Security Instructor | **Corvit Systems, Multan** | Mar – May 2025 · NAVTTC CEH programme |
-| System Administrator | **Tech Biz Security** | Infrastructure, deployment and security operations |
+🏆 **ZettaByt × National CERT Hackathon** — 11th of 70+ teams, competing solo
 
 ---
 
-## Stack
+### 💼 Services
 
-**Languages** PHP · JavaScript / TypeScript · Node.js · Python · SQL · C#
-**Frontend** React · Three.js · HTML5 · CSS3
-**Backend &amp; data** Express · MySQL / MariaDB · MongoDB · PostgreSQL · PDO
-**Security** Burp Suite · Nmap · OWASP Top 10 · Metasploit · Wireshark · subdomain enumeration · secure code review
-**Infrastructure** Linux · Nginx · Apache · systemd · SSH deployment · cPanel · Oracle Cloud
+Available for **penetration testing & VAPT**, **web & software development**, **secure code review**, and **cyber security training**. Fixed price, agreed before any work starts.
 
----
+<p align="center">
+  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/📧%20Email-waqasakram2003%40gmail.com-00d26a?style=for-the-badge&labelColor=0d1117"/></a>
+  &nbsp;
+  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/🌐%20Website-techbiz--sec.com-00d26a?style=for-the-badge&labelColor=0d1117"/></a>
+</p>
 
-## Services
-
-Available for **web and software development**, **penetration testing and VAPT**, **secure code
-review**, and **cyber security training**. Fixed price, agreed before any work starts.
-
-📧 **waqasakram2003@gmail.com** · 🌐 **[techbiz-sec.com](https://techbiz-sec.com)**
-
-<p align="center"><sub>
-  Waqas Akram — penetration tester, web developer and cyber security instructor based in Multan, Pakistan.
-</sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d26a,50:003d1a,100:0d1117&height=100&section=footer"/>
