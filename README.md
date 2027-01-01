@@ -1,159 +1,134 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:1e1b4b&height=150&section=header&text=Waqas%20Akram&fontColor=818cf8&fontSize=52&animation=fadeIn&fontAlignY=42&desc=Penetration%20Tester%20·%20Full-Stack%20Developer%20·%20Security%20Instructor&descAlignY=65&descSize=15&descColor=94a3b8"/>
+# Hi there, I'm Waqas Akram
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=818CF8&center=true&vCenter=true&random=false&width=620&lines=I+build+web+applications...;...then+I+break+them.;Penetration+Tester+%26+VAPT+Specialist;Full-Stack+Developer+%7C+PHP+%26+Node.js;Offensive+Security+Instructor+%7C+500%2B+Students;Building+Secure+Applications+%26+Systems" alt="Typing SVG"/>
-</p>
+I am a Penetration Tester, Full-Stack Developer, and Offensive Security Instructor with a deep passion for building secure web applications, identifying vulnerabilities before attackers do, and teaching the next generation of cybersecurity professionals.
 
-<p align="center">
-  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/Website-techbiz--sec.com-818cf8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a"/></a>&nbsp;
-  <a href="https://linkedin.com/in/waqas-akram-700329270"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a"/></a>&nbsp;
-  <a href="https://www.instagram.com/waqas_akram__/"><img src="https://img.shields.io/badge/Instagram-Follow-c13584?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f172a"/></a>&nbsp;
-  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-64748b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a"/></a>
-</p>
+My work spans both sides of security — I write the application and then I attack it the way an outsider would. This dual perspective allows me to build systems that are genuinely secure rather than systems that merely appear secure.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=waqasakram2003-arch&color=818cf8&style=flat-square&label=Profile+Views"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Offensive%20Security-a78bfa?style=flat-square&labelColor=0f172a"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Based-Pakistan-818cf8?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0f172a"/>
-</p>
+I take great satisfaction in designing real-world attack scenarios in a controlled setting while also building defensive solutions that detect and prevent those same techniques. For me, cybersecurity is not just a profession. It is a continuous journey of learning, experimenting, and sharing knowledge.
+
+Over the years I have worked on a wide range of projects spanning web security, full-stack development, security education, legal SaaS, e-commerce platforms, and live deployment on production infrastructure.
 
 ---
 
-<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+## My Areas of Interest
 
-### About Me
-
-Most developers hand over an application and hope it holds. I come at it from both sides — I write the application, and then I attack it the way an outsider would: the auth bypass, the IDOR, the injected parameter, the admin page that answers to a guessed URL.
-
-That second pass is the part most small businesses never get, and it is where I spend my time.
-
-I also teach this for a living. Over **500+ students** have come through my classes on offensive security.
-
-- **Academy Director & Penetration Tester** at Tech Biz Security
-- **Full-Stack Developer** — PHP · Node.js · React
-- **Offensive Security Instructor** at Zynex Solutions · 500+ students
-- **ZettaByt × National CERT Hackathon** — 11th of 70+ (solo)
-- **CompTIA Security+ ce** · TryHackMe Jr Pentester
-- Islamabad, Pakistan
-
-<br clear="right"/>
+- Penetration testing and VAPT
+- Offensive security and red teaming
+- Web application security
+- Secure software development
+- Full-stack web development
+- Security Operations Center (SOC) fundamentals
+- Capture The Flag design and competition
+- Security education and curriculum development
+- Business logic flaw exploitation
+- Infrastructure security
 
 ---
 
-### GitHub Stats
+## Penetration Testing and VAPT
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=waqasakram2003-arch&show_icons=true&theme=github_dark&hide_border=true&title_color=818cf8&icon_color=a78bfa&text_color=cbd5e1&bg_color=0f172a&count_private=true"/>
-  &nbsp;
-  <img width="48%" src="https://streak-stats.demolab.com/?user=waqasakram2003-arch&theme=github-dark-blue&hide_border=true&stroke=1e1b4b&ring=818cf8&fire=a78bfa&currStreakLabel=818cf8&background=0f172a&sideLabels=94a3b8&dates=94a3b8"/>
-</p>
+I specialize in web application penetration testing with a focus on identifying vulnerabilities that automated scanners routinely miss — the authentication bypass that requires understanding the application's flow, the IDOR that only surfaces under specific conditions, the business logic flaw that no scanner will ever flag.
 
----
+My approach combines manual testing with a deep understanding of how applications are built, which allows me to think like a developer and attack like an adversary simultaneously.
 
-### Tech Stack
+Areas I regularly work in:
 
-**Security**
-
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004088?style=flat-square&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-1e1b4b?style=flat-square&logo=owasp&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=flat-square&logo=kalilinux&logoColor=white)
-
-**Languages & Frameworks**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-**Databases & Infrastructure**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
+- Authentication bypass and session management flaws
+- Insecure Direct Object Reference (IDOR)
+- SQL injection and stored XSS
+- Business logic and access control vulnerabilities
+- API security testing
+- Privilege escalation on web applications
+- Secure code review
+- Misconfiguration assessment
 
 ---
 
-### What I Do
+## Full-Stack Development
 
-| Build | Break | Teach |
-| :--- | :--- | :--- |
-| Full-stack web apps in PHP and Node.js — custom admin panels, role-based access, real deployment pipelines | Web application penetration testing — authentication bypass, IDOR, injection, business-logic flaws, misconfiguration | Offensive security curriculum, hands-on labs and CTF events; 500+ students across three institutes |
-| Multi-tenant SaaS, e-commerce, booking and case-management systems | Secure code review: the query that forgot its visibility check, the endpoint that trusts the client | An end-to-end internship programme — cohorts, graded assignments, anti-cheat exams |
+Building production-ready web applications is the other half of my work. I develop complete systems from database to frontend, with real admin panels, role-based access control, and live deployment pipelines.
 
----
+Technologies I work with regularly:
 
-### Featured Work
+- PHP, Node.js, JavaScript, TypeScript
+- React, HTML, CSS
+- MySQL, MongoDB, PostgreSQL
+- Python, C#
+- Nginx, Linux, Oracle Cloud
+- n8n, Playwright, Gemini API
 
-#### Vulnerable & Secure Banking Application
-
-A banking application built **twice** — once deliberately vulnerable, once hardened — so the same feature can be attacked in one build and defended in the other, side by side.
-
-The vulnerable build carries real, exploitable flaws: stored XSS leading to persistent defacement, RCE, broken authentication, IDOR. The secure build closes each one and documents the fix.
-
-`Node.js` `Express` `MongoDB` `React`
-
-#### Production Systems, Live
-
-| Project | Description | Link |
-| :--- | :--- | :--- |
-| **Tech Biz Security** | Cyber security company site, academy, CTF platform, student portal & certificate system | [techbiz-sec.com](https://techbiz-sec.com) |
-| **Academy & LMS** | Internship cohorts, graded tasks, leaderboards, timed anti-cheat exams | [academy.techbiz-sec.com](https://academy.techbiz-sec.com) |
-| **OurCase** | Legal practice SaaS — matters, documents, deadlines, multi-user permissions | [ourcase.techbiz-sec.com](https://ourcase.techbiz-sec.com) |
-| **Safe Cash Exchange** | Currency exchange platform, three verticals, custom admin | [safecash.uk](https://safecash.uk) |
-| **Mason Law** | US personal-injury firm — full SEO, intake chatbot | [masonlawpersonalinjury.com](https://masonlawpersonalinjury.com) |
-| **Liberty SSD Law** | Nationwide disability-law firm, custom CMS, programmatic SEO | [masonsocialsec.com](https://masonsocialsec.com) |
-| **Mohan's Precast** | Precast concrete company site with full product catalogue and admin panel | [mohansprecast.com](https://mohansprecast.com) |
-| **Remote System Support & Employee Monitoring** | Consent-based remote support and employee monitoring — explicit opt-in, no hidden collection | [monitor.techbiz-sec.com](https://monitor.techbiz-sec.com) |
+Production systems I have built and currently maintain include a cyber security company platform with an integrated academy, LMS, CTF scoreboard, and certificate system, a legal practice SaaS, a currency exchange platform, US law firm websites with programmatic SEO, a precast concrete company site, and a remote system support and employee monitoring platform.
 
 ---
 
-### Experience
+## Security Education and Teaching
 
-| Role | Organisation | Period |
-| :--- | :--- | :--- |
-| Academy Director | **Tech Biz Security** | Current · Running end-to-end internship programme, cohorts, graded assessments |
-| Penetration Tester | **Tech Biz Security** | Current · Web application VAPT, secure code review, vulnerability assessments |
-| Offensive Security Instructor | **Zynex Solutions** | Jul 2025 – present · 500+ students |
-| Offensive Security Instructor | **Bano Qabil, Multan** | Jan – Apr 2026 · Appreciation Shield; students placed 2nd |
-| Offensive Security Instructor | **Corvit Systems, Multan** | Mar – May 2025 · NAVTTC programme |
-| System Administrator | **Tech Biz Security** | Infrastructure, deployment & security operations |
+Teaching offensive security is one of the most meaningful parts of my work. Over 500+ students have come through my classes across three institutes.
 
----
+My teaching covers practical, hands-on offensive security — not just theory. Students work through real vulnerabilities, lab environments, and CTF challenges designed to build genuine skill.
 
-### Certifications
+Teaching experience:
 
-<p>
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-e2231a?style=for-the-badge&logo=comptia&logoColor=white&labelColor=0f172a"/>
-  <img src="https://img.shields.io/badge/TryHackMe-Jr%20Penetration%20Tester-1e1b4b?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0f172a"/>
-  <img src="https://img.shields.io/badge/TryHackMe-Pre%20Security-1e1b4b?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0f172a"/>
-  <img src="https://img.shields.io/badge/Offensive%20Security-Instructor-818cf8?style=for-the-badge&labelColor=0f172a"/>
-</p>
-
-**BS Information Technology** — MNS University of Agriculture, Multan (CGPA 3.34)
-
-**ZettaByt × National CERT Hackathon** — 11th of 70+ teams, competing solo
+- Offensive Security Instructor at Zynex Solutions — July 2025 to present, 500+ students
+- Offensive Security Instructor at Bano Qabil, Multan — January to April 2026, Appreciation Shield awarded, students placed 2nd nationally
+- Offensive Security Instructor at Corvit Systems, Multan — March to May 2025, NAVTTC programme
+- Academy Director at Tech Biz Security — current, running full internship cohorts with graded assessments, anti-cheat exams, leaderboards, and certificate issuance
 
 ---
 
-### Services
+## Capture The Flag
 
-Available for **penetration testing & VAPT**, **web & software development**, **secure code review**, and **cyber security training**. Fixed price, agreed before any work starts.
+Designing CTF challenges is something I genuinely enjoy. The All-Pakistan CTF I organized through Tech Biz Security brought in teams from across the country and covered challenges spanning web exploitation, forensics, cryptography, and OSINT.
 
-<p align="center">
-  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-waqasakram2003%40gmail.com-64748b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a"/></a>
-  &nbsp;
-  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/Website-techbiz--sec.com-818cf8?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f172a"/></a>
-</p>
+I believe well-designed CTF challenges are one of the most effective ways to teach practical cybersecurity skills through experience.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:0f172a,100:020617&height=100&section=footer"/>
+---
+
+## Production Systems
+
+| Project | Description |
+| :--- | :--- |
+| Tech Biz Security | Cyber security company platform, academy, CTF, LMS, student portal, certificates — [techbiz-sec.com](https://techbiz-sec.com) |
+| Academy and LMS | Internship cohorts, graded tasks, anti-cheat timed exams, leaderboard — [academy.techbiz-sec.com](https://academy.techbiz-sec.com) |
+| OurCase | Legal practice SaaS, matters, documents, deadlines, multi-user roles — [ourcase.techbiz-sec.com](https://ourcase.techbiz-sec.com) |
+| Safe Cash Exchange | Currency exchange platform, three verticals, custom admin — [safecash.uk](https://safecash.uk) |
+| Mason Law | US personal-injury firm, full SEO, intake chatbot — [masonlawpersonalinjury.com](https://masonlawpersonalinjury.com) |
+| Liberty SSD Law | Nationwide disability-law firm, custom CMS, programmatic SEO — [masonsocialsec.com](https://masonsocialsec.com) |
+| Mohan's Precast | Precast concrete company site with product catalogue and admin — [mohansprecast.com](https://mohansprecast.com) |
+| Remote System Support and Employee Monitoring | Consent-based remote support and monitoring — [monitor.techbiz-sec.com](https://monitor.techbiz-sec.com) |
+
+---
+
+## Certifications
+
+- CompTIA Security+ ce
+- TryHackMe Jr Penetration Tester
+- TryHackMe Pre Security
+- Offensive Security Instructor (Zynex Solutions)
+
+BS Information Technology — MNS University of Agriculture, Multan — CGPA 3.34
+
+ZettaByt × National CERT Hackathon — 11th of 70+ teams, competing solo
+
+---
+
+## Goals
+
+- Grow Tech Biz Security into a recognized offensive security firm
+- Publish original security research and CVEs
+- Build and release open-source security tools
+- Develop a comprehensive, practical cybersecurity curriculum
+- Expand the academy to cover advanced red teaming tracks
+- Continue mentoring aspiring security professionals
+- Compete at an international CTF level
+- Build AI-integrated security automation platforms
+
+---
+
+## Connect
+
+- Website: [techbiz-sec.com](https://techbiz-sec.com)
+- LinkedIn: [linkedin.com/in/waqas-akram-700329270](https://linkedin.com/in/waqas-akram-700329270)
+- Instagram: [instagram.com/waqas_akram__](https://www.instagram.com/waqas_akram__/)
+- Email: waqasakram2003@gmail.com
+- Location: Islamabad, Pakistan
