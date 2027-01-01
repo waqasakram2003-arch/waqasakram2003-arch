@@ -412,11 +412,10 @@ BS Information Technology — MNS University of Agriculture, Multan — CGPA 3.3
 
 ## Goals
 
-- Grow Tech Biz Security into a recognized offensive security firm
 - Publish original security research and CVEs
 - Build and release open-source security tools
 - Develop a comprehensive, practical cybersecurity curriculum
-- Expand the academy to cover advanced red teaming and SOC tracks
+- Expand our security academy to cover advanced red teaming and SOC tracks
 - Compete at an international CTF level
 - Mentor aspiring security professionals across Pakistan
 - Build AI-integrated security automation platforms
