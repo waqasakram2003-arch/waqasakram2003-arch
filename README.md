@@ -31,9 +31,9 @@ That second pass is the part most small businesses never get, and it is where I 
 
 I also teach this for a living. Over **500+ students** have come through my classes on offensive security.
 
-- **Penetration Tester & VAPT Specialist** — web app focus
+- **Academy Director & Penetration Tester** at Tech Biz Security
 - **Full-Stack Developer** — PHP · Node.js · React
-- **Offensive Security Instructor** at Zynex Solutions
+- **Offensive Security Instructor** at Zynex Solutions · 500+ students
 - **ZettaByt × National CERT Hackathon** — 11th of 70+ (solo)
 - **CompTIA Security+ ce** · TryHackMe Jr Pentester
 - Islamabad, Pakistan
@@ -113,17 +113,20 @@ The vulnerable build carries real, exploitable flaws: stored XSS leading to pers
 | **Safe Cash Exchange** | Currency exchange platform, three verticals, custom admin | [safecash.uk](https://safecash.uk) |
 | **Mason Law** | US personal-injury firm — full SEO, intake chatbot | [masonlawpersonalinjury.com](https://masonlawpersonalinjury.com) |
 | **Liberty SSD Law** | Nationwide disability-law firm, custom CMS, programmatic SEO | [masonsocialsec.com](https://masonsocialsec.com) |
-| **Remote Support** | Consent-based remote support & monitoring — explicit opt-in, no hidden collection | [monitor.techbiz-sec.com](https://monitor.techbiz-sec.com) |
+| **Mohan's Precast** | Precast concrete company site with full product catalogue and admin panel | [mohansprecast.com](https://mohansprecast.com) |
+| **Remote System Support & Employee Monitoring** | Consent-based remote support and employee monitoring — explicit opt-in, no hidden collection | [monitor.techbiz-sec.com](https://monitor.techbiz-sec.com) |
 
 ---
 
-### Teaching Experience
+### Experience
 
 | Role | Organisation | Period |
 | :--- | :--- | :--- |
+| Academy Director | **Tech Biz Security** | Current · Running end-to-end internship programme, cohorts, graded assessments |
+| Penetration Tester | **Tech Biz Security** | Current · Web application VAPT, secure code review, vulnerability assessments |
 | Offensive Security Instructor | **Zynex Solutions** | Jul 2025 – present · 500+ students |
-| Cyber Security Instructor | **Bano Qabil, Multan** | Jan – Apr 2026 · Appreciation Shield; students placed 2nd |
-| Cyber Security Instructor | **Corvit Systems, Multan** | Mar – May 2025 · NAVTTC programme |
+| Offensive Security Instructor | **Bano Qabil, Multan** | Jan – Apr 2026 · Appreciation Shield; students placed 2nd |
+| Offensive Security Instructor | **Corvit Systems, Multan** | Mar – May 2025 · NAVTTC programme |
 | System Administrator | **Tech Biz Security** | Infrastructure, deployment & security operations |
 
 ---
