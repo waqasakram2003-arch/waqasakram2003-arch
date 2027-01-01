@@ -123,18 +123,37 @@ Languages and technologies I work with regularly:
 
 ---
 
-## Security Education and Teaching
+## Professional Experience
 
-Teaching offensive security is one of the most meaningful parts of my work. Over 500+ students have come through my classes across three institutes.
+### Penetration Tester
 
-My teaching covers practical, hands-on offensive security — not just theory. Students work through real vulnerabilities, lab environments, and CTF challenges designed to build genuine skill rather than surface-level familiarity with tools.
+I work as a penetration tester conducting web application, network, and Active Directory assessments for clients. My engagements cover identifying real vulnerabilities that present genuine risk — not surface-level automated scan results — and delivering clear, actionable reports that help organizations actually fix what is broken.
 
-Teaching experience:
+My pentesting work spans:
 
-- Offensive Security Instructor at Zynex Solutions — July 2025 to present, 500+ students
-- Offensive Security Instructor at Bano Qabil, Multan — January to April 2026, Appreciation Shield awarded, students placed 2nd nationally
-- Offensive Security Instructor at Corvit Systems, Multan — March to May 2025, NAVTTC programme
-- Academy Director at Tech Biz Security — current, running full internship cohorts with graded assessments, anti-cheat timed exams, leaderboards, and certificate issuance
+- Web application penetration testing and VAPT
+- Network infrastructure assessments
+- Active Directory and internal network engagements
+- Business logic and access control testing
+- Security consulting and advisory
+
+### Academy Director — Tech Biz Security
+
+I founded and run the cybersecurity academy at Tech Biz Security. The programme takes students from fundamentals through to practical offensive security skills, running structured internship cohorts with a full grading system, anti-cheat timed exams, automated leaderboards, and certificate issuance on completion.
+
+The academy has grown to include CEH v13 and SOC Analyst tracks with hundreds of enrolled students across multiple cohorts.
+
+### Offensive Security Instructor — Zynex Solutions
+
+Teaching offensive security since July 2025. Over 500+ students trained in practical penetration testing, covering web application attacks, network security, and hands-on lab environments.
+
+### Offensive Security Instructor — Bano Qabil, Multan
+
+Delivered the cybersecurity curriculum from January to April 2026. Students placed 2nd nationally in the programme's final assessment. Awarded an Appreciation Shield for outstanding student outcomes.
+
+### Offensive Security Instructor — Corvit Systems, Multan
+
+Delivered practical cybersecurity training under the NAVTTC programme from March to May 2025.
 
 ---
 
