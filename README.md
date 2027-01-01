@@ -1,22 +1,22 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003d1a,100:00d26a&height=140&section=header&text=Waqas%20Akram&fontColor=00d26a&fontSize=52&animation=fadeIn&fontAlignY=42&desc=Penetration%20Tester%20·%20Full-Stack%20Developer%20·%20Security%20Instructor&descAlignY=65&descSize=15&descColor=8b949e"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1e2a3a&height=140&section=header&text=Waqas%20Akram&fontColor=58a6ff&fontSize=52&animation=fadeIn&fontAlignY=42&desc=Penetration%20Tester%20·%20Full-Stack%20Developer%20·%20Security%20Instructor&descAlignY=65&descSize=15&descColor=8b949e"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00D26A&center=true&vCenter=true&random=false&width=620&lines=I+build+web+applications...;...then+I+break+them.;Penetration+Tester+%26+VAPT+Specialist;Full-Stack+Developer+%7C+PHP+%26+Node.js;500%2B+Students+Trained+%7C+CEH+v13;Building+Secure+Applications+%26+Systems" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&random=false&width=620&lines=I+build+web+applications...;...then+I+break+them.;Penetration+Tester+%26+VAPT+Specialist;Full-Stack+Developer+%7C+PHP+%26+Node.js;Offensive+Security+Instructor+%7C+500%2B+Students;Building+Secure+Applications+%26+Systems" alt="Typing SVG"/>
 </p>
 
 <p align="center">
-  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/🌐%20Website-techbiz--sec.com-00d26a?style=for-the-badge&labelColor=0d1117"/></a>&nbsp;
-  <a href="https://linkedin.com/in/waqas-akram-700329270"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>&nbsp;
-  <a href="https://www.instagram.com/waqas_akram__/"><img src="https://img.shields.io/badge/Instagram-Follow-e4405f?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117"/></a>&nbsp;
-  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ff6b6b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/Website-techbiz--sec.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22"/></a>&nbsp;
+  <a href="https://linkedin.com/in/waqas-akram-700329270"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=161b22"/></a>&nbsp;
+  <a href="https://www.instagram.com/waqas_akram__/"><img src="https://img.shields.io/badge/Instagram-Follow-c13584?style=for-the-badge&logo=instagram&logoColor=white&labelColor=161b22"/></a>&nbsp;
+  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-8b949e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22"/></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=waqasakram2003-arch&color=00d26a&style=flat-square&label=Profile+Views"/>
+  <img src="https://komarev.com/ghpvc/?username=waqasakram2003-arch&color=58a6ff&style=flat-square&label=Profile+Views"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Focus-Offensive%20Security-00d26a?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Focus-Offensive%20Security-f78166?style=flat-square&labelColor=161b22"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Location-Pakistan-00d26a?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Based-Pakistan-58a6ff?style=flat-square&logo=googlemaps&logoColor=white&labelColor=161b22"/>
 </p>
 
 ---
@@ -33,7 +33,7 @@ I also teach this for a living. Over **500+ students** have come through my clas
 
 - 🔐 **Penetration Tester & VAPT Specialist** — web app focus
 - 🏗️ **Full-Stack Developer** — PHP · Node.js · React
-- 🎓 **Cyber Security Instructor** at Zynex Solutions
+- 🎓 **Offensive Security Instructor** at Zynex Solutions
 - 🏆 **ZettaByt × National CERT Hackathon** — 11th of 70+ (solo)
 - 📜 **CompTIA Security+ ce** · TryHackMe Jr Pentester
 - 📍 Islamabad, Pakistan
@@ -45,9 +45,9 @@ I also teach this for a living. Over **500+ students** have come through my clas
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=waqasakram2003-arch&show_icons=true&theme=github_dark&hide_border=true&title_color=00d26a&icon_color=00d26a&text_color=c9d1d9&bg_color=0d1117&count_private=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=waqasakram2003-arch&show_icons=true&theme=github_dark&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&bg_color=0d1117&count_private=true"/>
   &nbsp;
-  <img width="48%" src="https://streak-stats.demolab.com/?user=waqasakram2003-arch&theme=github-dark-blue&hide_border=true&stroke=0d1117&ring=00d26a&fire=ff6b6b&currStreakLabel=00d26a&background=0d1117&sideLabels=8b949e&dates=8b949e"/>
+  <img width="48%" src="https://streak-stats.demolab.com/?user=waqasakram2003-arch&theme=github-dark-blue&hide_border=true&stroke=161b22&ring=58a6ff&fire=f78166&currStreakLabel=58a6ff&background=0d1117&sideLabels=8b949e&dates=8b949e"/>
 </p>
 
 ---
@@ -57,10 +57,10 @@ I also teach this for a living. Over **500+ students** have come through my clas
 **Security**
 
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004088?style=flat-square&logo=nmap&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-004088?style=flat-square&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-000000?style=flat-square&logo=owasp&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-21262d?style=flat-square&logo=owasp&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=flat-square&logo=kalilinux&logoColor=white)
 
 **Languages & Frameworks**
@@ -88,14 +88,14 @@ I also teach this for a living. Over **500+ students** have come through my clas
 
 | 🏗️ Build | 🔓 Break | 🎓 Teach |
 | :--- | :--- | :--- |
-| Full-stack web apps in PHP and Node.js — custom admin panels, role-based access, real deployment pipelines | Web application penetration testing — authentication bypass, IDOR, injection, business-logic flaws, misconfiguration | CEH v13 curriculum, hands-on labs and CTF events; 500+ students across three institutes |
+| Full-stack web apps in PHP and Node.js — custom admin panels, role-based access, real deployment pipelines | Web application penetration testing — authentication bypass, IDOR, injection, business-logic flaws, misconfiguration | Offensive security curriculum, hands-on labs and CTF events; 500+ students across three institutes |
 | Multi-tenant SaaS, e-commerce, booking and case-management systems | Secure code review: the query that forgot its visibility check, the endpoint that trusts the client | An end-to-end internship programme I run — cohorts, graded assignments, anti-cheat exams |
 
 ---
 
 ### 🚀 Featured Work
 
-#### 🔐 Vulnerable & Secure Banking Application — *Final Year Project*
+#### 🔐 Vulnerable & Secure Banking Application
 
 A banking application built **twice** — once deliberately vulnerable, once hardened — so the same feature can be attacked in one build and defended in the other, side by side.
 
@@ -121,7 +121,7 @@ The vulnerable build carries real, exploitable flaws: stored XSS → persistent 
 
 | Role | Organisation | Period |
 | :--- | :--- | :--- |
-| Cyber Security Instructor | **Zynex Solutions** | Jul 2025 – present · 500+ students · CEH v13 |
+| Offensive Security Instructor | **Zynex Solutions** | Jul 2025 – present · 500+ students |
 | Cyber Security Instructor | **Bano Qabil, Multan** | Jan – Apr 2026 · Appreciation Shield; students placed 2nd |
 | Cyber Security Instructor | **Corvit Systems, Multan** | Mar – May 2025 · NAVTTC CEH programme |
 | System Administrator | **Tech Biz Security** | Infrastructure, deployment & security operations |
@@ -131,10 +131,10 @@ The vulnerable build carries real, exploitable flaws: stored XSS → persistent 
 ### 📜 Certifications
 
 <p>
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-e2231a?style=for-the-badge&logo=comptia&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/TryHackMe-Jr%20Penetration%20Tester-212c42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/TryHackMe-Pre%20Security-212c42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=0d1117"/>
-  <img src="https://img.shields.io/badge/CEH%20v13-Labs%20%26%20Exam%20Prep-00d26a?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-e2231a?style=for-the-badge&logo=comptia&logoColor=white&labelColor=161b22"/>
+  <img src="https://img.shields.io/badge/TryHackMe-Jr%20Penetration%20Tester-212c42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=161b22"/>
+  <img src="https://img.shields.io/badge/TryHackMe-Pre%20Security-212c42?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=161b22"/>
+  <img src="https://img.shields.io/badge/Offensive%20Security-Instructor-58a6ff?style=for-the-badge&labelColor=161b22"/>
 </p>
 
 🎓 **BS Information Technology** — MNS University of Agriculture, Multan (CGPA 3.34)
@@ -148,9 +148,9 @@ The vulnerable build carries real, exploitable flaws: stored XSS → persistent 
 Available for **penetration testing & VAPT**, **web & software development**, **secure code review**, and **cyber security training**. Fixed price, agreed before any work starts.
 
 <p align="center">
-  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/📧%20Email-waqasakram2003%40gmail.com-00d26a?style=for-the-badge&labelColor=0d1117"/></a>
+  <a href="mailto:waqasakram2003@gmail.com"><img src="https://img.shields.io/badge/Email-waqasakram2003%40gmail.com-8b949e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161b22"/></a>
   &nbsp;
-  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/🌐%20Website-techbiz--sec.com-00d26a?style=for-the-badge&labelColor=0d1117"/></a>
+  <a href="https://techbiz-sec.com"><img src="https://img.shields.io/badge/Website-techbiz--sec.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161b22"/></a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d26a,50:003d1a,100:0d1117&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2a3a,50:161b22,100:0d1117&height=100&section=footer"/>
