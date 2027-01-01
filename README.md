@@ -19,7 +19,7 @@ Over the years I have worked on a wide range of projects spanning web security, 
 - Social media account security
 - Business logic flaw exploitation
 - Full-stack web development
-- Security Operations Center (SOC) fundamentals
+- SOC Analyst Level 1
 - Capture The Flag design and competition
 - Security education and curriculum development
 - API security testing
@@ -210,9 +210,12 @@ I enjoy designing and managing infrastructure for real production environments. 
 
 ## Certifications and Recognition
 
+- CEH v13 Master — labs completed, exam-prepared
+- ISC2 CC — Certified in Cybersecurity
+- PJPT — Practical Junior Penetration Tester
+- TryHackMe Jr Penetration Tester — path completed
+- TryHackMe SOC Analyst Level 1
 - CompTIA Security+ ce
-- TryHackMe Jr Penetration Tester
-- TryHackMe Pre Security
 - Offensive Security Instructor — Zynex Solutions
 - Appreciation Shield — Bano Qabil for student performance
 - ZettaByt × National CERT Hackathon — 11th of 70+ teams, competing solo
