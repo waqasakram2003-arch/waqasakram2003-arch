@@ -193,6 +193,82 @@ I enjoy designing and managing infrastructure for real production environments. 
 
 ---
 
+## Active Directory Pentesting
+
+Active Directory is the backbone of most corporate environments and one of the most rewarding attack surfaces to understand deeply. I work with AD environments to identify misconfigurations, privilege escalation paths, and lateral movement opportunities that attackers exploit in real engagements.
+
+My AD pentesting work covers both internal network access scenarios and scenarios where initial foothold has already been established.
+
+Areas I work in:
+
+- Enumeration using BloodHound, ldapdomaindump, and manual LDAP queries
+- Kerberoasting and AS-REP roasting
+- Pass-the-Hash and Pass-the-Ticket attacks
+- DCSync and credential dumping
+- Silver Ticket and Golden Ticket attacks
+- ACL abuse and permission misconfigurations
+- Unconstrained and constrained delegation attacks
+- LAPS and group policy abuse
+- SMB relay and NTLM relay attacks
+- Living off the land using native Windows tools
+- Post-exploitation and persistence in AD environments
+- Forest and trust relationship exploitation
+- Privilege escalation from domain user to domain admin
+
+Tools I use in AD engagements:
+
+- BloodHound and SharpHound for attack path mapping
+- Impacket suite for protocol-level attacks
+- CrackMapExec for network and AD assessment
+- Rubeus for Kerberos attacks
+- Mimikatz for credential extraction
+- PowerView and PowerSploit for AD enumeration
+- Responder for credential capture
+- Evil-WinRM for remote Windows management
+- Kerbrute for username enumeration
+
+---
+
+## Network Pentesting
+
+Network penetration testing requires a systematic approach to identifying exposed services, weak configurations, and trust relationships that can be chained together to move laterally or escalate access.
+
+I perform network assessments against both internal and externally facing infrastructure, looking for attack paths that automated scanners routinely miss.
+
+Areas I cover in network pentesting:
+
+- Network reconnaissance and host discovery
+- Port scanning and service fingerprinting
+- Protocol-level vulnerability identification
+- Firewall and IDS/IPS evasion techniques
+- Man-in-the-middle attacks on internal networks
+- VLAN hopping and network segmentation bypass
+- DNS enumeration and zone transfer attempts
+- SNMP enumeration and exploitation
+- VPN and remote access assessment
+- Wireless network security assessment basics
+- Network device misconfiguration identification
+- Service exploitation (FTP, SSH, Telnet, RDP, SMB, HTTP)
+- Credential brute forcing against network services
+- Internal network pivoting and tunneling
+- Post-exploitation network persistence
+
+Tools I use in network engagements:
+
+- Nmap for host and service discovery
+- Metasploit Framework for exploitation
+- Wireshark and tcpdump for traffic analysis
+- Responder for network poisoning
+- Netcat and Socat for shells and tunneling
+- Proxychains for pivoting through compromised hosts
+- Nessus and OpenVAS for vulnerability scanning
+- Enum4linux for SMB and NetBIOS enumeration
+- SNMPwalk for SNMP enumeration
+- Hydra and Medusa for credential attacks
+- Impacket for SMB and Kerberos attacks
+
+---
+
 ## Tools and Skills
 
 ### Penetration Testing and VAPT Tools
