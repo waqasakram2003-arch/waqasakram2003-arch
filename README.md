@@ -288,108 +288,94 @@ Tools I use in network engagements:
 
 ---
 
-## Tools and Skills
+## Skills
 
-### Penetration Testing and VAPT Tools
+**Programming & Scripting Languages**
 
-Tools I use regularly in offensive engagements and security assessments:
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-- Burp Suite Pro — web application interception, scanning, and manual exploitation
-- Nmap — network discovery, port scanning, and service enumeration
-- Metasploit Framework — exploitation and post-exploitation
-- Nikto — web server vulnerability scanner
-- SQLMap — automated SQL injection detection and exploitation
-- Gobuster and Dirbuster — directory and file brute forcing
-- Hydra and Medusa — credential brute forcing
-- Netcat and Socat — network connections and reverse shells
-- Wireshark — network traffic analysis and packet capture
-- Responder — network poisoning and credential capture
-- John the Ripper and Hashcat — password cracking
-- CrackMapExec — network and AD assessment
-- BloodHound — Active Directory attack path mapping
-- Impacket — network protocol tools and AD exploitation
-- WPScan — WordPress vulnerability scanning
-- Nuclei — template-based vulnerability scanning
-- ffuf — fast web fuzzer for directory, parameter, and content discovery
-- theHarvester — OSINT and email/subdomain harvesting
-- Shodan — internet-facing asset discovery
-- ExifTool — metadata extraction and analysis
+**Penetration Testing & Offensive Security**
 
-### SOC and Defensive Tools
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![SQLMap](https://img.shields.io/badge/SQLMap-CC0000?style=for-the-badge&logo=databricks&logoColor=white)
+![Hashcat](https://img.shields.io/badge/Hashcat-000000?style=for-the-badge&logo=hashnode&logoColor=white)
+![BloodHound](https://img.shields.io/badge/BloodHound-DC143C?style=for-the-badge&logo=graphql&logoColor=white)
+![Impacket](https://img.shields.io/badge/Impacket-8B0000?style=for-the-badge&logo=python&logoColor=white)
+![Nuclei](https://img.shields.io/badge/Nuclei-00BFFF?style=for-the-badge&logo=projectdiscovery&logoColor=white)
+![ffuf](https://img.shields.io/badge/ffuf-FF4500?style=for-the-badge&logo=go&logoColor=white)
+![Responder](https://img.shields.io/badge/Responder-8A2BE2?style=for-the-badge&logo=linux&logoColor=white)
 
-Tools I use in security operations, monitoring, and incident response:
+**Active Directory & Network Tools**
 
-- Splunk — SIEM, log ingestion, search, and dashboards
-- Elastic Stack (ELK) — log aggregation, indexing, and visualization
-- Wazuh — open-source SIEM and endpoint detection
-- Snort and Suricata — network intrusion detection
-- Zeek — network traffic analysis and logging
-- YARA — malware pattern matching and detection rules
-- Volatility — memory forensics and analysis
-- Autopsy — digital forensics investigation
-- Wireshark — packet analysis for incident investigation
-- TheHive — security incident response platform
-- MITRE ATT&CK Framework — threat modeling and detection mapping
-- Sysmon — Windows system monitoring and logging
-- OSQuery — endpoint visibility and threat hunting
-- Sigma — detection rule writing for SIEM platforms
-- CyberChef — data decoding, encoding, and transformation
+![CrackMapExec](https://img.shields.io/badge/CrackMapExec-B22222?style=for-the-badge&logo=windows&logoColor=white)
+![Rubeus](https://img.shields.io/badge/Rubeus-800000?style=for-the-badge&logo=dotnet&logoColor=white)
+![Mimikatz](https://img.shields.io/badge/Mimikatz-4B0082?style=for-the-badge&logo=windows&logoColor=white)
+![Evil-WinRM](https://img.shields.io/badge/Evil--WinRM-8B008B?style=for-the-badge&logo=windows&logoColor=white)
+![PowerView](https://img.shields.io/badge/PowerView-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Netcat](https://img.shields.io/badge/Netcat-333333?style=for-the-badge&logo=linux&logoColor=white)
+![Proxychains](https://img.shields.io/badge/Proxychains-228B22?style=for-the-badge&logo=linux&logoColor=white)
 
-### Reconnaissance and OSINT
+**SOC & Defensive Security**
 
-- Maltego — visual OSINT and link analysis
-- Recon-ng — web reconnaissance framework
-- theHarvester — email, domain, and IP harvesting
-- Amass — subdomain enumeration and attack surface mapping
-- Subfinder — passive subdomain discovery
-- dnsx — DNS resolution and enumeration
-- Shodan and Censys — exposed asset discovery
-- Google Dorks — advanced search operator techniques
-- Wayback Machine and archive analysis
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-3D97D3?style=for-the-badge&logo=wazuh&logoColor=white)
+![Snort](https://img.shields.io/badge/Snort-CC0000?style=for-the-badge&logo=snort&logoColor=white)
+![YARA](https://img.shields.io/badge/YARA-FF8C00?style=for-the-badge&logo=virustotal&logoColor=white)
+![Volatility](https://img.shields.io/badge/Volatility-696969?style=for-the-badge&logo=python&logoColor=white)
+![CyberChef](https://img.shields.io/badge/CyberChef-1E90FF?style=for-the-badge&logo=gchq&logoColor=white)
 
-### Development Languages
+**Recon & OSINT**
 
-- PHP — primary backend language for most production systems
-- JavaScript and TypeScript — frontend and Node.js backend
-- Python — automation, scripting, security tools, and AI integration
-- C# — .NET application development
-- Bash — Linux scripting and automation
-- PowerShell — Windows automation and administration
-- HTML and CSS — frontend structure and styling
-- SQL — database queries, stored procedures, and optimization
+![Shodan](https://img.shields.io/badge/Shodan-AA0000?style=for-the-badge&logo=shodan&logoColor=white)
+![Maltego](https://img.shields.io/badge/Maltego-4682B4?style=for-the-badge&logo=maltego&logoColor=white)
+![Amass](https://img.shields.io/badge/Amass-FF6347?style=for-the-badge&logo=owasp&logoColor=white)
+![Subfinder](https://img.shields.io/badge/Subfinder-00CED1?style=for-the-badge&logo=projectdiscovery&logoColor=white)
+![theHarvester](https://img.shields.io/badge/theHarvester-DAA520?style=for-the-badge&logo=python&logoColor=white)
 
-### Development Frameworks and Libraries
+**Web & Application Development**
 
-- Node.js and Express — REST APIs and backend services
-- React — frontend single-page applications
-- Laravel basics — PHP MVC framework
-- Playwright — browser automation and scraping
-- n8n — workflow and automation orchestration
-- Gemini API — AI integration and content generation
-- REST API design and consumption
-- JWT and session-based authentication implementation
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-### Databases
+**Databases**
 
-- MySQL and MariaDB — primary relational databases for production systems
-- MongoDB — document store for Node.js applications
-- PostgreSQL — advanced relational database
-- SQLite — lightweight embedded database
-- Redis — caching and session storage basics
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### Infrastructure and DevOps
+**Operating Systems & Infrastructure**
 
-- Linux — Ubuntu, Kali, Arch, CentOS administration
-- Windows Server — basic administration and hardening
-- Nginx — reverse proxy, SSL termination, virtual hosting
-- Apache — web server configuration
-- Oracle Cloud — VM provisioning and network configuration
-- SSH — key-based authentication, tunneling, and secure deployment
-- Git — version control and deployment workflows
-- cPanel — shared hosting management
-- Hostinger — deployment and file management via API
-- Docker basics — containerization for development environments
-- Certbot and Let's Encrypt — SSL certificate management
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=openssh&logoColor=white)
 
 ---
 
