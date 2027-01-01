@@ -1,12 +1,12 @@
 # Hi there, I'm Waqas Akram
 
-I am a Penetration Tester, Full-Stack Developer, and Offensive Security Instructor with a deep passion for building secure web applications, identifying vulnerabilities before attackers do, and teaching the next generation of cybersecurity professionals.
+I am a Penetration Tester, Secure Web Application Developer, Full-Stack Developer, and Offensive Security Instructor with a deep passion for building secure systems, identifying vulnerabilities before attackers do, and teaching the next generation of cybersecurity professionals.
 
 My work spans both sides of security — I write the application and then I attack it the way an outsider would. This dual perspective allows me to build systems that are genuinely secure rather than systems that merely appear secure.
 
-I take great satisfaction in designing real-world attack scenarios in a controlled setting while also building defensive solutions that detect and prevent those same techniques. For me, cybersecurity is not just a profession. It is a continuous journey of learning, experimenting, and sharing knowledge.
+I take great satisfaction in designing real-world attack scenarios in controlled environments while also building defensive solutions that detect and prevent those same techniques. For me, cybersecurity is not just a profession. It is a continuous journey of learning, experimenting, and sharing knowledge.
 
-Over the years I have worked on a wide range of projects spanning web security, full-stack development, security education, legal SaaS, e-commerce platforms, and live deployment on production infrastructure.
+Over the years I have worked on a wide range of projects spanning web security, full-stack development, security education, legal SaaS, e-commerce platforms, social media account security, and live deployment on production infrastructure.
 
 ---
 
@@ -14,13 +14,15 @@ Over the years I have worked on a wide range of projects spanning web security, 
 
 - Penetration testing and VAPT
 - Offensive security and red teaming
+- Secure web application development
 - Web application security
-- Secure software development
+- Social media account security
+- Business logic flaw exploitation
 - Full-stack web development
 - Security Operations Center (SOC) fundamentals
 - Capture The Flag design and competition
 - Security education and curriculum development
-- Business logic flaw exploitation
+- API security testing
 - Infrastructure security
 
 ---
@@ -41,6 +43,68 @@ Areas I regularly work in:
 - Privilege escalation on web applications
 - Secure code review
 - Misconfiguration assessment
+- Client-side security flaws
+
+---
+
+## Secure Web Application Development
+
+Building secure applications is not a separate phase that happens after development — it is a discipline woven into every line of code. I approach software development with security as a first principle rather than an afterthought.
+
+When I build an application, I think about how an attacker would approach every feature I write. This mindset has shaped how I design authentication flows, handle user input, structure access control, and validate business logic across dozens of production systems.
+
+Areas I focus on:
+
+- Secure coding practices from day one
+- Input validation and output encoding
+- Role-based access control design
+- Session management and token security
+- Parameterized queries and injection prevention
+- Sensitive data handling and storage
+- Secure file upload handling
+- API authentication and authorization
+- Rate limiting and abuse prevention
+- Security headers and CSP implementation
+
+---
+
+## Social Media Account Security
+
+Social media account security is an area I work in regularly, both from an offensive and defensive perspective. Compromised social accounts cause significant reputational and financial damage, and the attack surface is often underestimated.
+
+I have worked with individuals and businesses on securing their digital presence, analyzing how account takeovers occur, and implementing practices that make targeted attacks significantly harder.
+
+Areas that fall under this work:
+
+- Account takeover techniques and prevention
+- Phishing and credential harvesting awareness
+- Two-factor authentication implementation
+- Session hijacking and cookie theft
+- Password hygiene and credential stuffing defense
+- Recovery option security
+- Impersonation and fake account identification
+- Brand protection on social platforms
+- Digital footprint and OSINT exposure assessment
+- Post-compromise recovery procedures
+
+---
+
+## Web Application Security
+
+Web applications are the most common attack surface I encounter in both offensive engagements and defensive consulting. Understanding how they fail is the foundation of building ones that hold.
+
+Technologies and methodologies I regularly work with:
+
+- OWASP Top 10
+- Burp Suite and manual testing techniques
+- Authentication and authorization testing
+- Session management analysis
+- Cross-site scripting and injection attacks
+- File inclusion and path traversal
+- Server-side request forgery
+- Insecure deserialization
+- Security misconfiguration
+- Broken access control
 
 ---
 
@@ -48,16 +112,14 @@ Areas I regularly work in:
 
 Building production-ready web applications is the other half of my work. I develop complete systems from database to frontend, with real admin panels, role-based access control, and live deployment pipelines.
 
-Technologies I work with regularly:
+Languages and technologies I work with regularly:
 
-- PHP, Node.js, JavaScript, TypeScript
+- PHP, Node.js, JavaScript, TypeScript, Python, C#
 - React, HTML, CSS
 - MySQL, MongoDB, PostgreSQL
-- Python, C#
-- Nginx, Linux, Oracle Cloud
-- n8n, Playwright, Gemini API
-
-Production systems I have built and currently maintain include a cyber security company platform with an integrated academy, LMS, CTF scoreboard, and certificate system, a legal practice SaaS, a currency exchange platform, US law firm websites with programmatic SEO, a precast concrete company site, and a remote system support and employee monitoring platform.
+- Nginx, Linux, Oracle Cloud, Windows Server
+- n8n, Playwright, Gemini API, REST APIs
+- Git, SSH, cPanel, Hostinger, custom deployment pipelines
 
 ---
 
@@ -65,22 +127,69 @@ Production systems I have built and currently maintain include a cyber security 
 
 Teaching offensive security is one of the most meaningful parts of my work. Over 500+ students have come through my classes across three institutes.
 
-My teaching covers practical, hands-on offensive security — not just theory. Students work through real vulnerabilities, lab environments, and CTF challenges designed to build genuine skill.
+My teaching covers practical, hands-on offensive security — not just theory. Students work through real vulnerabilities, lab environments, and CTF challenges designed to build genuine skill rather than surface-level familiarity with tools.
 
 Teaching experience:
 
 - Offensive Security Instructor at Zynex Solutions — July 2025 to present, 500+ students
 - Offensive Security Instructor at Bano Qabil, Multan — January to April 2026, Appreciation Shield awarded, students placed 2nd nationally
 - Offensive Security Instructor at Corvit Systems, Multan — March to May 2025, NAVTTC programme
-- Academy Director at Tech Biz Security — current, running full internship cohorts with graded assessments, anti-cheat exams, leaderboards, and certificate issuance
+- Academy Director at Tech Biz Security — current, running full internship cohorts with graded assessments, anti-cheat timed exams, leaderboards, and certificate issuance
 
 ---
 
 ## Capture The Flag
 
-Designing CTF challenges is something I genuinely enjoy. The All-Pakistan CTF I organized through Tech Biz Security brought in teams from across the country and covered challenges spanning web exploitation, forensics, cryptography, and OSINT.
+Designing and competing in CTF challenges is something I genuinely enjoy. I have organized All-Pakistan CTF events through Tech Biz Security that brought in teams from across the country.
 
-I believe well-designed CTF challenges are one of the most effective ways to teach practical cybersecurity skills through experience.
+I believe well-designed CTF challenges are one of the most effective ways to teach practical cybersecurity skills through experience rather than theory.
+
+As a CTF builder I design challenges across multiple categories:
+
+- Web application exploitation
+- Authentication bypass and access control
+- Injection vulnerabilities
+- Forensics and log analysis
+- Cryptography and encoding
+- OSINT and reconnaissance
+- Steganography
+- Network analysis
+- Reverse engineering basics
+- Binary exploitation
+
+As a competitor I have participated in multiple online and local CTF events and use the format regularly to sharpen offensive skills in controlled environments.
+
+---
+
+## Security Automation
+
+Automation is an increasingly important part of modern security work. I enjoy building tools and pipelines that reduce manual effort while improving coverage and consistency.
+
+Projects and areas I have worked on:
+
+- Automated web vulnerability scanning pipelines
+- Recon automation using Playwright and Python
+- AI-integrated security workflows using n8n and Gemini API
+- Automated certificate and report generation systems
+- Student grading and assessment automation
+- Lead generation and outreach automation
+- Monitoring and alerting pipelines for production systems
+- Content scheduling and social media automation
+
+---
+
+## Infrastructure
+
+I enjoy designing and managing infrastructure for real production environments. Systems I have built and maintained include:
+
+- Linux and Windows servers on Oracle Cloud
+- Nginx reverse proxy and SSL configuration
+- SSH key-based deployment workflows
+- cPanel hosting management
+- Custom deployment pipelines for PHP and Node.js applications
+- MariaDB and MySQL database administration
+- Automated backup and recovery procedures
+- Self-hosted tools including n8n and Playwright environments
 
 ---
 
@@ -99,16 +208,16 @@ I believe well-designed CTF challenges are one of the most effective ways to tea
 
 ---
 
-## Certifications
+## Certifications and Recognition
 
 - CompTIA Security+ ce
 - TryHackMe Jr Penetration Tester
 - TryHackMe Pre Security
-- Offensive Security Instructor (Zynex Solutions)
+- Offensive Security Instructor — Zynex Solutions
+- Appreciation Shield — Bano Qabil for student performance
+- ZettaByt × National CERT Hackathon — 11th of 70+ teams, competing solo
 
 BS Information Technology — MNS University of Agriculture, Multan — CGPA 3.34
-
-ZettaByt × National CERT Hackathon — 11th of 70+ teams, competing solo
 
 ---
 
@@ -118,10 +227,24 @@ ZettaByt × National CERT Hackathon — 11th of 70+ teams, competing solo
 - Publish original security research and CVEs
 - Build and release open-source security tools
 - Develop a comprehensive, practical cybersecurity curriculum
-- Expand the academy to cover advanced red teaming tracks
-- Continue mentoring aspiring security professionals
+- Expand the academy to cover advanced red teaming and SOC tracks
 - Compete at an international CTF level
+- Mentor aspiring security professionals across Pakistan
 - Build AI-integrated security automation platforms
+- Establish a recognized CTF competition brand
+
+---
+
+## Open Source and Community
+
+I believe in sharing knowledge whenever possible. Through Tech Biz Security and the academy I run, I focus on:
+
+- Building practical internship programmes that produce employable security professionals
+- Designing free educational lab environments for hands-on learning
+- Organizing CTF events accessible to students across Pakistan
+- Publishing technical content and tutorials
+- Creating reusable tools for security education
+- Mentoring individuals entering the cybersecurity field
 
 ---
 
