@@ -8,6 +8,11 @@ I take great satisfaction in designing real-world attack scenarios in controlled
 
 Over the years I have worked on a wide range of projects spanning web security, full-stack development, security education, legal SaaS, e-commerce platforms, social media account security, and live deployment on production infrastructure.
 
+**Learning Roadmaps** — built from real internship lab reports at TechBiz Security Academy:
+
+- [CEH v13 Ethical Hacking — 6-Week Roadmap](CEH-Learning-Roadmap.md) — Recon, Scanning, Enumeration, Web Attacks, Metasploit, Password Cracking, Capstone
+- [SOC Analyst Level 1 — 6-Week Roadmap](SOC-Learning-Roadmap.md) — Linux/Windows Logs, Wireshark, SIEM, Phishing Analysis, Threat Intel, Incident Response, Capstone
+
 ---
 
 ## My Areas of Interest
